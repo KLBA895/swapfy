@@ -97,6 +97,7 @@ export default function ItemSubmitPage() {
 
     const { error } = await supabase.from("items").insert({
       user_id: user.id,
+      name: String(formData.get("name") || profileName || user.user_metadata?.name || ""),
       title: formData.get("itemTitle") as string,
       category: formData.get("category") as string,
       condition: formData.get("condition") as string,
