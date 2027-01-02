@@ -27,7 +27,8 @@ export default function ImpressumPage() {
               <p>
                 <strong>SWAPFY</strong><br />
                 Inhaber: Klaudio Batinić<br />
-                Vollständige Geschäftsadresse: [Strasse, Hausnummer, PLZ und Ort ergänzen]<br />
+                Schulgutstrasse 1<br />
+                8953 Dietikon<br />
                 Schweiz
               </p>
               <p>
@@ -46,7 +47,8 @@ export default function ImpressumPage() {
               <p>
                 <strong>SWAPFY</strong><br />
                 Owner: Klaudio Batinić<br />
-                Full business address: [Add street, number, postal code and city]<br />
+                Schulgutstrasse 1<br />
+                8953 Dietikon<br />
                 Switzerland
               </p>
               <p>
