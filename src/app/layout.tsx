@@ -16,8 +16,8 @@ export const metadata: Metadata = {
     "SWAPFY is a Swiss platform for fair item swapping. Exchange unused items directly with others.",
 
   icons: {
-    icon: [{ url: "/swapfy-icon.svg", type: "image/svg+xml" }],
-    shortcut: "/swapfy-icon.svg",
+    icon: [{ url: "/swapfy-favicon.png", type: "image/png", sizes: "64x64" }],
+    shortcut: "/swapfy-favicon.png",
   },
 
   openGraph: {
