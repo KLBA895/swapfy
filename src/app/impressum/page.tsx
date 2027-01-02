@@ -25,23 +25,18 @@ export default function ImpressumPage() {
             <h1 className="mt-6 text-4xl font-semibold tracking-[-0.02em]">Impressum</h1>
             <div className="mt-8 space-y-6 leading-relaxed text-[#0A1F44]/80">
               <p>
-              <strong>SWAPFY</strong><br />
-Inhaber: Klaudio Batinić<br />
-Dietikon, Schweiz
+                <strong>SWAPFY</strong><br />
+                Inhaber: Klaudio Batinić<br />
+                Schulgutstrasse 1<br />
+                8953 Dietikon<br />
+                Schweiz
               </p>
               <p>
-E-Mail:
-<br />
-info@elitecv.ch
-</p>
-
-<p className="text-sm text-[#0A1F44]/60">
-Die offizielle Kontaktadresse info@swapfy.ch wird derzeit eingerichtet.
-Anfragen können vorübergehend über info@elitecv.ch eingereicht werden.
-</p>
+                E-Mail:<br />
+                <a href="mailto:info@swapfy.ch" className="underline">info@swapfy.ch</a>
+              </p>
               <p>
-              Verantwortlich für den Inhalt:
-              Klaudio Batinić
+                Verantwortlich für den Inhalt: Klaudio Batinić
               </p>
             </div>
           </>
@@ -50,20 +45,19 @@ Anfragen können vorübergehend über info@elitecv.ch eingereicht werden.
             <h1 className="mt-6 text-4xl font-semibold tracking-[-0.02em]">Imprint</h1>
             <div className="mt-8 space-y-6 leading-relaxed text-[#0A1F44]/80">
               <p>
-              <strong>EliteCV</strong><br />
-Owner: Klaudio Batinić<br />
-Dietikon, Switzerland
+                <strong>SWAPFY</strong><br />
+                Owner: Klaudio Batinić<br />
+                Schulgutstrasse 1<br />
+                8953 Dietikon<br />
+                Switzerland
               </p>
               <p>
-Email:
-<br />
-info@elitecv.ch
-</p>
-
-<p className="text-sm text-[#0A1F44]/60">
-The official contact address info@swapfy.ch is currently being set up.
-Until then, enquiries can be sent to info@elitecv.ch.
-</p>
+                Email:<br />
+                <a href="mailto:info@swapfy.ch" className="underline">info@swapfy.ch</a>
+              </p>
+              <p>
+                Responsible for content: Klaudio Batinić
+              </p>
             </div>
           </>
         )}
